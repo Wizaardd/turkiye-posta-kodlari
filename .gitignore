@@ -1,0 +1,21 @@
+# Toplanan veri — repoya eklenmez
+veri/
+*.csv
+*.json.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Ortam / gizli dosyalar
+.env
+.env.*
+
+# Editör / işletim sistemi
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
